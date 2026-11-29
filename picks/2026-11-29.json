@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+    "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "An agent can produce a valid tool call and still violate the rules of your domain. Frank Coyle shows how ontologies add logical constraints around probabilistic LLMs, using an agent loop to locate checks before and after tool execution. He connects shared definitions and reusable vocabularies to knowledge graphs, Claude Code hooks, and validation with Pydantic, SHACL and SPARQL. Speaker …",
+    "date": "2026-11-29 14:00 UTC",
+    "date_iso": "2026-11-29T14:00:07Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+    "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Millions of people use Workday to check their pay, book time off and find their team, and most of those requests are too simple to wait on a full LLM turn. Scott Roberts, principal engineer at Workday, shows how Workday's Sana uses Jev as a System One model from the UI to the database: picking the right action card while …",
+    "date": "2026-11-28 20:00 UTC",
+    "date_iso": "2026-11-28T20:00:34Z"
+  }
+]
