@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
+    "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Connecting more tools can make an enterprise assistant less reliable when those tools disagree. Utkarsh Shrivastava shares lessons from rolling out Netflix’s internal agentic suite to more than 10,000 employees. He explains why MCP connections alone cannot resolve data ownership or ambiguous metrics, then outlines role based access controls, regression evaluations, continuous integration and three judges for resolving conflicts: owners, …",
+    "date": "2026-11-30 20:00 UTC",
+    "date_iso": "2026-11-30T20:00:08Z"
+  },
+  {
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "source": "Netflix Tech Blog",
+    "type": "blog",
+    "summary": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough bit …",
+    "date": "2026-11-30 17:01 UTC",
+    "date_iso": "2026-11-30T17:01:05Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
+    "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "As agents take on longer goals, the bottleneck shifts to human attention. Sydney Runkle explains how proactive agents respond to events and schedules, and how memory helps them learn from past context, feedback and outcomes. Using LangChain examples, she explores dreaming pipelines, useful silence, review interfaces and gradual autonomy, then answers questions about organizational memory, permissions and keeping memories relevant. …",
+    "date": "2026-11-30 14:00 UTC",
+    "date_iso": "2026-11-30T14:00:11Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "date": "2026-11-30 08:00 UTC",
+    "date_iso": "2026-11-30T08:00:00Z"
+  },
+  {
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "title": "People must remain in control of the future",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "date": "2026-11-30 00:00 UTC",
+    "date_iso": "2026-11-30T00:00:00Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "date": "2026-11-30 00:00 UTC",
+    "date_iso": "2026-11-30T00:00:00Z"
+  }
+]
