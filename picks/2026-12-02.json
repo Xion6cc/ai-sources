@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+    "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+    "source": "Lex Fridman",
+    "type": "youtube",
+    "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sb See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. *Transcript:* https://lexfridman.com/daniel-kokotajlo-transcript …",
+    "date": "2026-12-01 20:53 UTC",
+    "date_iso": "2026-12-01T20:53:53Z"
+  },
+  {
+    "url": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4",
+    "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+    "source": "Pinterest Engineering",
+    "type": "blog",
+    "summary": "Author: Tan Wang | Staff Software Engineer, Agent Platform Introduction At Pinterest, we want engineers to leverage AI and have the flexible funding to do so. Builders need budget to develop, test, and iterate on our products, without needing to wait for one of their managers to assign them more when needs arise. Managers and leaders need to see their …",
+    "date": "2026-12-01 20:31 UTC",
+    "date_iso": "2026-12-01T20:31:01Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=TI9MiZJnFSg",
+    "title": "Building World-Class GTM into an Agent — Mihail Eric, Monaco",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Building a useful sales agent means capturing the judgment of experienced sellers, not just automating outreach. Mihail Eric explains how Monaco combines company data, agent workspaces, evolving memory and expert guided evaluations in its GTM platform. He walks through reengagement and lookalike prospecting agents, then describes how shared tools, internal product use and embedding sales experts in the product team …",
+    "date": "2026-12-01 20:00 UTC",
+    "date_iso": "2026-12-01T20:00:13Z"
+  },
+  {
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "date": "2026-12-01 16:30 UTC",
+    "date_iso": "2026-12-01T16:30:00Z"
+  },
+  {
+    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+    "title": "Inside Ramp's AI Transformation",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "Overview of seven key decisions that turned a finance company &#8220;AI-native&#8221; within two years. Could it be a blueprint for success in the AI era? Deepdive",
+    "date": "2026-12-01 16:17 UTC",
+    "date_iso": "2026-12-01T16:17:11Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=sMkeP2FQWbc",
+    "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries …",
+    "date": "2026-12-01 14:00 UTC",
+    "date_iso": "2026-12-01T14:00:21Z"
+  }
+]
