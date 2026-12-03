@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=EQHbmhPT4oY",
+    "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "An AI connector does not turn decades of private equity folders into a usable database. Joe Zein walks through the engineering work between those two states: deduplication, document parsing, typed extraction and entity resolution. He explains why the system of record lives in Postgres, where graph computations help, and how scoped MCP tools, human review and ongoing intake keep institutional …",
+    "date": "2026-12-03 01:00 UTC",
+    "date_iso": "2026-12-03T01:00:26Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+    "title": "Closing the Agentic Loop — Kent C. Dodds",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Kent C. Dodds shows how he manages a 1.5 million line codebase with coding agents. He walks through the workflow behind Kody, using a map of reusable primitives, architectural decision records and a short AGENTS.md to guide implementation. Pull request contracts and deterministic shipping checks keep intent and verification explicit. Friction logs, feature flags, tested backups and production feedback complete …",
+    "date": "2026-12-02 20:00 UTC",
+    "date_iso": "2026-12-02T20:00:22Z"
+  },
+  {
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "title": "The demand for frontier intelligence",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "date": "2026-12-02 20:00 UTC",
+    "date_iso": "2026-12-02T20:00:00Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "date": "2026-12-02 20:00 UTC",
+    "date_iso": "2026-12-02T20:00:00Z"
+  },
+  {
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+    "date": "2026-12-02 18:30 UTC",
+    "date_iso": "2026-12-02T18:30:34Z"
+  },
+  {
+    "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+    "title": "How Ramp builds with AI",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "Ramp&#8217;s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+    "date": "2026-12-02 16:56 UTC",
+    "date_iso": "2026-12-02T16:56:36Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=wFj0jbgSJmU",
+    "title": "How Ramp builds with AI",
+    "source": "The Pragmatic Engineer",
+    "type": "youtube",
+    "summary": "Why did a fintech company build its own coding agent, managed agent platform, and model router? And what made it decide to start selling some of these tools externally? Today’s guests are Rahul Sengottuvelu, CTO of Ramp, and Veeral Patel, a founding engineer and the Head of Applied AI there. We start with how Rahul merges hundreds of pull requests …",
+    "date": "2026-12-02 16:54 UTC",
+    "date_iso": "2026-12-02T16:54:43Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=L7hEflQAQeg",
+    "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Not every step in an automation needs a general purpose LLM. Chibi Vikram and Kevin Bernstein show how UiPath combines deterministic workflows, fast Jev decisions and deeper agent reasoning in Maestro Flow. A live fraud investigation leads into experiments with tournament reranking and email classification, illustrating how evaluation driven search can uncover useful architectures and concentrate expensive reasoning where it …",
+    "date": "2026-12-02 14:00 UTC",
+    "date_iso": "2026-12-02T14:00:24Z"
+  }
+]
