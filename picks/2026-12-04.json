@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
+    "title": "Fighting Slop — Ankit Jain, Aviator",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Four times as many pull requests overwhelmed Aviator’s existing review process, Ankit Jain reports. He explains how his nine engineer team moved from reading diffs to reviewing intent, decisions and evidence. His six step framework covers agents arguing before a pull request, capturing intent, codifying repeated comments, proving behavior, debating decisions and owning guardrails. Concrete examples show where deterministic checks …",
+    "date": "2026-12-04 14:00 UTC",
+    "date_iso": "2026-12-04T14:00:02Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
+    "title": "Should This Merge? — Itamar Friedman, Qodo",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "A code review can find no defects and still approve a risky change. Itamar Friedman explains how to assess merge risk through three separate signals: blast radius, behavioral complexity and potential damage. He shows how concise explanations, repeated risk checks and different review policies can route routine pull requests toward automatic approval while escalating uncertain or consequential changes to people. …",
+    "date": "2026-12-04 01:00 UTC",
+    "date_iso": "2026-12-04T01:00:05Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
+    "title": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "An empty loop becomes a coding agent when it can inspect files, use tools and act on their results. Tejas Kumar builds the surrounding harness step by step, adding permissions, usage budgets, context management and task phases. He then runs the same machinery with a local IBM Granite model and browser tools, showing which parts of an agent platform are …",
+    "date": "2026-12-03 20:00 UTC",
+    "date_iso": "2026-12-03T20:00:08Z"
+  },
+  {
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+    "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+    "date": "2026-12-03 17:20 UTC",
+    "date_iso": "2026-12-03T17:20:57Z"
+  }
+]
