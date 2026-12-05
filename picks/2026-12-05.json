@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
+    "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their own tools. Through examples from agent swarms, plugins and the agent manager interface, he argues for …",
+    "date": "2026-12-05 14:00 UTC",
+    "date_iso": "2026-12-05T14:00:24Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
+    "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries …",
+    "date": "2026-12-05 00:00 UTC",
+    "date_iso": "2026-12-05T00:00:29Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+    "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing …",
+    "date": "2026-12-04 20:00 UTC",
+    "date_iso": "2026-12-04T20:00:27Z"
+  },
+  {
+    "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+    "source": "Meta Engineering",
+    "type": "blog",
+    "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set [...] Read More... The post …",
+    "date": "2026-12-04 18:56 UTC",
+    "date_iso": "2026-12-04T18:56:54Z"
+  }
+]
