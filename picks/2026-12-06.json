@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+    "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement …",
+    "date": "2026-12-06 14:00 UTC",
+    "date_iso": "2026-12-06T14:00:30Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ijF-QqQzsZM",
+    "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 2",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Live from the Hilton Sydney, join the Day 2 keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 2: Tuesday, December 8, 2026 Keynote programme: 9:00–11:00 AM Sydney (AEDT / UTC+11) US start: Monday, December 7 at 1:00 PM Pacific / 4:00 PM Central / 5:00 PM Eastern Venue: Hilton Sydney, Australia Day …",
+    "date": "2026-12-06 03:09 UTC",
+    "date_iso": "2026-12-06T03:09:11Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=foA3Iio0Uzs",
+    "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 1",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Live from the Hilton Sydney, join the opening keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 1: Monday, December 7, 2026 Keynote programme: 9:30–11:30 AM Sydney (AEDT / UTC+11) US start: Sunday, December 6 at 1:30 PM Pacific / 4:30 PM Central / 5:30 PM Eastern Venue: Hilton Sydney, Australia Day 1 …",
+    "date": "2026-12-05 21:06 UTC",
+    "date_iso": "2026-12-05T21:06:21Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+    "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matters before pursuing …",
+    "date": "2026-12-05 20:00 UTC",
+    "date_iso": "2026-12-05T20:00:06Z"
+  }
+]
