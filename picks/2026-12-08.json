@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "title": "What’s a “software factory” anyway?",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "The term &#8220;software factory&#8221; is getting very popular &#8211; even though nobody&#8217;s building fully autonomous &#8220;factories&#8221;. Software factories were tried decades before: will things be different this time?",
+    "date": "2026-12-08 16:59 UTC",
+    "date_iso": "2026-12-08T16:59:28Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=1KedACPCONk",
+    "title": "The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "An agent exploring several possible fixes needs isolated copies of more than its conversation. Ankit Mathur explains the infrastructure behind a workforce of agents, from branchable data and persistent memory to sandboxes and file systems. He shows why each branch needs the original working state, how shared memory can be consolidated, and how branching lets agents test competing approaches before …",
+    "date": "2026-12-08 14:00 UTC",
+    "date_iso": "2026-12-08T14:00:21Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "date": "2026-12-08 08:00 UTC",
+    "date_iso": "2026-12-08T08:00:00Z"
+  },
+  {
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "date": "2026-12-08 05:00 UTC",
+    "date_iso": "2026-12-08T05:00:00Z"
+  },
+  {
+    "url": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4",
+    "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+    "source": "Pinterest Engineering",
+    "type": "blog",
+    "summary": "Zehao Xu | Sr Data Scientist; Kevin O’Sullivan | Staff Data Scientist; Attila Dobi | Sr. Staff Data Scientist; Aravindh Manickavasagam | Staff Technical Program Manager; Tony Paek | Manager II; Data Scientist By calibrating once with labels we already produce and reusing that calibration across experiments, Pinterest can measure content prevalence daily across hundreds of experiment arms and global …",
+    "date": "2026-12-07 20:01 UTC",
+    "date_iso": "2026-12-07T20:01:01Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+    "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason …",
+    "date": "2026-12-07 20:00 UTC",
+    "date_iso": "2026-12-07T20:00:11Z"
+  }
+]
