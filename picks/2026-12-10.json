@@ -1,0 +1,110 @@
+[
+  {
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "title": "Update on the May 2026 GitHub security incident",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+    "date": "2026-12-10 22:01 UTC",
+    "date_iso": "2026-12-10T22:01:44Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
+    "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa’s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval, partnered data and concise cited excerpts can improve the information available to an …",
+    "date": "2026-12-10 20:00 UTC",
+    "date_iso": "2026-12-10T20:00:36Z"
+  },
+  {
+    "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+    "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+    "source": "Meta Engineering",
+    "type": "blog",
+    "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...] Read More... The post …",
+    "date": "2026-12-10 18:00 UTC",
+    "date_iso": "2026-12-10T18:00:32Z"
+  },
+  {
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+    "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+    "date": "2026-12-10 17:36 UTC",
+    "date_iso": "2026-12-10T17:36:16Z"
+  },
+  {
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "title": "Investing in San Francisco",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "date": "2026-12-10 15:00 UTC",
+    "date_iso": "2026-12-10T15:00:00Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
+    "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can guide merge decisions and low risk automation, while engineers stay responsible for risky changes, incidents, architecture and the …",
+    "date": "2026-12-10 14:00 UTC",
+    "date_iso": "2026-12-10T14:00:23Z"
+  },
+  {
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "title": "Honoring human rights defenders",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "date": "2026-12-10 14:00 UTC",
+    "date_iso": "2026-12-10T14:00:00Z"
+  },
+  {
+    "url": "https://openai.com/policies/au-privacy-information",
+    "title": "Additional privacy information for Australian users",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "date": "2026-12-10 12:00 UTC",
+    "date_iso": "2026-12-10T12:00:00Z"
+  },
+  {
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "title": "Reconstructing molecular structures with AI",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "date": "2026-12-10 08:00 UTC",
+    "date_iso": "2026-12-10T08:00:00Z"
+  },
+  {
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "title": "GitHub availability report: November 2026",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+    "date": "2026-12-10 01:36 UTC",
+    "date_iso": "2026-12-10T01:36:41Z"
+  },
+  {
+    "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "title": "Launch and grow your business faster with Stripe in Claude Duet",
+    "source": "Stripe Blog",
+    "type": "blog",
+    "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
+    "date": "2026-12-10 00:00 UTC",
+    "date_iso": "2026-12-10T00:00:00Z"
+  },
+  {
+    "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+    "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+    "source": "Stripe Blog",
+    "type": "blog",
+    "summary": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
+    "date": "2026-12-10 00:00 UTC",
+    "date_iso": "2026-12-10T00:00:00Z"
+  }
+]
