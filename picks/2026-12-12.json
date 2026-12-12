@@ -1,47 +1,29 @@
 [
   {
-    "url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
-    "title": "Building an internal data science agent at Pinterest",
-    "source": "Pinterest Engineering",
-    "type": "blog",
-    "summary": "Rahul Chaudhary, Sr. Data Scientist Pinterest is a data-driven company. Teams across the business rely on data to make decisions every day, but getting a trustworthy answer has often meant having a data science partner or deep knowledge of SQL and our data warehouse. To close that gap, the Core Data Science team built Dash , an internal data science …",
-    "date": "2026-12-11 20:01 UTC",
-    "date_iso": "2026-12-11T20:01:01Z"
-  },
-  {
-    "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
-    "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+    "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
+    "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
     "source": "AI Engineer",
     "type": "youtube",
-    "summary": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agents in the Cloud workflow, remote iOS testing and narrated bug reports, with an emphasis …",
-    "date": "2026-12-11 20:00 UTC",
-    "date_iso": "2026-12-11T20:00:09Z"
+    "summary": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, and controlling the costs …",
+    "date": "2026-12-12 20:00 UTC",
+    "date_iso": "2026-12-12T20:00:22Z"
   },
   {
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "title": "Introducing GPT‑6.3 Astra",
-    "source": "OpenAI",
-    "type": "blog",
-    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "date": "2026-12-11 19:00 UTC",
-    "date_iso": "2026-12-11T19:00:00Z"
-  },
-  {
-    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-    "source": "Netflix Tech Blog",
-    "type": "blog",
-    "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, …",
-    "date": "2026-12-11 17:01 UTC",
-    "date_iso": "2026-12-11T17:01:03Z"
-  },
-  {
-    "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
-    "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+    "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
+    "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
     "source": "AI Engineer",
     "type": "youtube",
-    "summary": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then shows how subtracting code, limiting roadmap noise and checking releases help the team keep shipping …",
-    "date": "2026-12-11 14:00 UTC",
-    "date_iso": "2026-12-11T14:00:16Z"
+    "summary": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The …",
+    "date": "2026-12-12 14:00 UTC",
+    "date_iso": "2026-12-12T14:00:33Z"
+  },
+  {
+    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "title": "How US and Chinese LLMs Build on Each Other",
+    "source": "Sebastian Raschka",
+    "type": "blog",
+    "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+    "date": "2026-12-12 12:21 UTC",
+    "date_iso": "2026-12-12T12:21:28Z"
   }
 ]
