@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+    "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and …",
+    "date": "2026-12-13 20:00 UTC",
+    "date_iso": "2026-12-13T20:00:15Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
+    "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared infrastructure could …",
+    "date": "2026-12-13 14:00 UTC",
+    "date_iso": "2026-12-13T14:00:29Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qAfbI1Y8hzk",
+    "title": "Kun's New Agentic Engineering Workflow ft. GPT 6.3 Astra, Fable 5.2, Infinitary",
+    "source": "Kun Chen (@kunchenguid)",
+    "type": "youtube",
+    "summary": "Infinitary: https://getinfinitary.com/ Open source repo: https://github.com/infinitary-labs/infinitary-apps The typing game: https://strongtype.org/ My son Eddie has a YT channel too: https://www.youtube.com/@eddie-play-z Find everything from me here: https://linktr.ee/kunchenguid Chapters: 00:00:00 Intro 00:01:46 The harness I use 00:07:06 Requirements 00:11:04 The mindset shift 00:12:03 Parallel planning 00:15:26 Multiple projects 00:17:07 Decision making 00:23:45 Iterating on a plan 00:31:18 Decision inbox 00:34:03 Interactive prototypes 00:50:34 …",
+    "date": "2026-12-13 02:45 UTC",
+    "date_iso": "2026-12-13T02:45:10Z"
+  }
+]
