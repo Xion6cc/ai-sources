@@ -1,5 +1,105 @@
 [
   {
+    "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+    "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "When every teammate runs coding agents, one main branch and one shared backlog become coordination problems. Patrick Debois maps the shift from solo coding to multiplayer software factories: dividing ownership, isolating context, resolving conflicting intent and testing combinations of changes. He connects those technical patterns to shared decisions, review risk and factory maintenance, then takes audience questions about budgets, product …",
+    "date": "2026-12-14 20:00 UTC",
+    "date_str": "2026-12-14",
+    "date_iso": "2026-12-14T20:00:04Z",
+    "thumbnail_url": "https://img.youtube.com/vi/jff02Et8VvA/mqdefault.jpg",
+    "view_count": 9768,
+    "view_count_display": "9.8K views",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-14_Multiplayer-Software-Factories-Patrick-Debois-Tessl.md"
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "date": "2026-12-14 20:00 UTC",
+    "date_str": "2026-12-14",
+    "date_iso": "2026-12-14T20:00:00Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-14_OpenAI-and-NORAD-bring-more-holiday-magic-to-NORAD-Tracks-Santa.md"
+  },
+  {
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "date": "2026-12-14 18:00 UTC",
+    "date_str": "2026-12-14",
+    "date_iso": "2026-12-14T18:00:00Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-14_Meet-Skydive.md"
+  },
+  {
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "date": "2026-12-14 18:00 UTC",
+    "date_str": "2026-12-14",
+    "date_iso": "2026-12-14T18:00:00Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-14_Is-insurance-the-answer.md"
+  },
+  {
+    "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+    "source": "Meta Engineering",
+    "type": "blog",
+    "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques [...] Read More... The post …",
+    "date": "2026-12-14 17:00 UTC",
+    "date_str": "2026-12-14",
+    "date_iso": "2026-12-14T17:00:41Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-14_Exploring-AI-Assisted-Privacy-Vulnerability-Discovery.md"
+  },
+  {
+    "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "source": "Meta Engineering",
+    "type": "blog",
+    "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our previous post, we [...] Read More... The post …",
+    "date": "2026-12-14 16:59 UTC",
+    "date_str": "2026-12-14",
+    "date_iso": "2026-12-14T16:59:59Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-14_From-Batch-to-Streaming-Reusing-a-Migration-Methodology-at-Meta-Scale.md"
+  },
+  {
+    "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+    "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects daily agent …",
+    "date": "2026-12-14 14:00 UTC",
+    "date_str": "2026-12-14",
+    "date_iso": "2026-12-14T14:00:26Z",
+    "thumbnail_url": "https://img.youtube.com/vi/G5HSZdJKzCQ/mqdefault.jpg",
+    "view_count": 6044,
+    "view_count_display": "6.0K views",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-14_Do-it-All-with-Devin-Charlie-Meyer-Giovanni-DAntonio-Cognition.md"
+  },
+  {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "date": "2026-12-14 12:00 UTC",
+    "date_str": "2026-12-14",
+    "date_iso": "2026-12-14T12:00:00Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-14_Preserving-human-understanding-in-the-age-of-superintelligence.md"
+  },
+  {
     "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
     "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
     "source": "AI Engineer",
@@ -1744,20 +1844,6 @@
     "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-15_Understanding-Positional-Embeddings-in-Modern-LLMs.md"
   },
   {
-    "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
-    "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
-    "source": "AI Engineer",
-    "type": "youtube",
-    "summary": "11,000 pull requests in one month, with a revert rate around 0.5%. Lauren Tan (poteto) shares how the Grok Bot team at SpaceXSI scales AI coding agents through software architecture, lint rules, automated testing, runtime verification and formal verification with TLA+ and Lean. See how Cursor agents and pstack turn these software engineering foundations into reliable software factories. Speaker info: …",
-    "date": "2026-11-14 18:30 UTC",
-    "date_str": "2026-11-14",
-    "date_iso": "2026-11-14T18:30:09Z",
-    "thumbnail_url": "https://img.youtube.com/vi/O_zcc6Xl12g/mqdefault.jpg",
-    "view_count": 244081,
-    "view_count_display": "244.1K views",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-14_All-Code-Is-Slop-Except-Mine-Lauren-Tan-SpaceXSI.md"
-  },
-  {
     "title": "The missing map of the sky",
     "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
     "source": "Anthropic Research",
@@ -1840,5 +1926,29 @@
     "date_iso": "",
     "thumbnail_url": "",
     "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-21_Claude-solves-two-open-problems-in-the-physics-of-black-holes.md"
+  },
+  {
+    "title": "A new dwarf planet, hidden in public data",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "source": "Anthropic Research",
+    "type": "blog",
+    "summary": "",
+    "date": "Unknown date",
+    "date_str": "2026-12-15",
+    "date_iso": "",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-15_A-new-dwarf-planet-hidden-in-public-data.md"
+  },
+  {
+    "title": "The political economy of multi-agent governance",
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "source": "Anthropic Research",
+    "type": "blog",
+    "summary": "",
+    "date": "Unknown date",
+    "date_str": "2026-12-15",
+    "date_iso": "",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-15_The-political-economy-of-multi-agent-governance.md"
   }
 ]
