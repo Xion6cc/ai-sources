@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=bQp756z71R0",
+    "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that …",
+    "date": "2026-12-15 20:00 UTC",
+    "date_iso": "2026-12-15T20:00:32Z"
+  },
+  {
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "title": "Isolating, observing and controlling AI agents",
+    "source": "Netflix Tech Blog",
+    "type": "blog",
+    "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers. When agents act on a developer’s behalf, they inherit that trust without the judgment the developer would bring. To …",
+    "date": "2026-12-15 18:05 UTC",
+    "date_iso": "2026-12-15T18:05:53Z"
+  },
+  {
+    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "source": "Netflix Tech Blog",
+    "type": "blog",
+    "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our centralized gateways provide a common place to observe those exchanges, but turning them into analytical records introduces …",
+    "date": "2026-12-15 18:05 UTC",
+    "date_iso": "2026-12-15T18:05:43Z"
+  },
+  {
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "The judgement bubble",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "date": "2026-12-15 18:00 UTC",
+    "date_iso": "2026-12-15T18:00:00Z"
+  },
+  {
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "date": "2026-12-15 18:00 UTC",
+    "date_iso": "2026-12-15T18:00:00Z"
+  },
+  {
+    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+    "title": "One dev, a new language, three months: the story of Exact",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "The creator of Expo built a new &#8220;AI-native&#8221; language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+    "date": "2026-12-15 17:37 UTC",
+    "date_iso": "2026-12-15T17:37:25Z"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+    "date": "2026-12-15 16:00 UTC",
+    "date_iso": "2026-12-15T16:00:00Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
+    "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project’s PR …",
+    "date": "2026-12-15 14:00 UTC",
+    "date_iso": "2026-12-15T14:00:21Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "date": "2026-12-15 08:00 UTC",
+    "date_iso": "2026-12-15T08:00:00Z"
+  },
+  {
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "date": "2026-12-15 06:00 UTC",
+    "date_iso": "2026-12-15T06:00:00Z"
+  }
+]
