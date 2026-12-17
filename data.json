@@ -1,5 +1,43 @@
 [
   {
+    "title": "A Framework for Anonymizing Unstructured Data",
+    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+    "source": "Meta Engineering",
+    "type": "blog",
+    "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post [...] Read More... The post …",
+    "date": "2026-12-17 00:30 UTC",
+    "date_str": "2026-12-17",
+    "date_iso": "2026-12-17T00:30:37Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-17_A-Framework-for-Anonymizing-Unstructured-Data.md"
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "date": "2026-12-17 00:00 UTC",
+    "date_str": "2026-12-17",
+    "date_iso": "2026-12-17T00:00:00Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-17_PerfectTed-is-making-AI-everyones-advantage.md"
+  },
+  {
+    "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+    "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongside tests. The workshop also covers CI failure diagnosis, merge controls and checks across …",
+    "date": "2026-12-16 20:00 UTC",
+    "date_str": "2026-12-16",
+    "date_iso": "2026-12-16T20:00:29Z",
+    "thumbnail_url": "https://img.youtube.com/vi/d9EXwn1Eshs/mqdefault.jpg",
+    "view_count": 7892,
+    "view_count_display": "7.9K views",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-16_Hands-on-Gitar-An-AI-Code-Verification-Agent-for-Your-CI-Taylor-Luttrell-William.md"
+  },
+  {
     "title": "How to use evals to make GitHub Copilot more effective",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
     "source": "GitHub Engineering",
@@ -1844,30 +1882,6 @@
     "date_iso": "2026-11-17T16:11:23Z",
     "thumbnail_url": "https://substackcdn.com/image/fetch/$s_!k1yV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8fecea03-44c9-44ef-8f85-fc46e4e4f69a_910x1062.png",
     "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-17_Inference-engineering-for-software-engineers.md"
-  },
-  {
-    "title": "Strengthening NATO and allied cyber defenses with AI",
-    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-    "source": "OpenAI",
-    "type": "blog",
-    "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-    "date": "2026-11-17 00:00 UTC",
-    "date_str": "2026-11-17",
-    "date_iso": "2026-11-17T00:00:00Z",
-    "thumbnail_url": "",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-17_Strengthening-NATO-and-allied-cyber-defenses-with-AI.md"
-  },
-  {
-    "title": "Introducing OpenAI for Chile",
-    "url": "https://openai.com/index/introducing-openai-for-chile",
-    "source": "OpenAI",
-    "type": "blog",
-    "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "date": "2026-11-17 00:00 UTC",
-    "date_str": "2026-11-17",
-    "date_iso": "2026-11-17T00:00:00Z",
-    "thumbnail_url": "",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-17_Introducing-OpenAI-for-Chile.md"
   },
   {
     "title": "The missing map of the sky",
