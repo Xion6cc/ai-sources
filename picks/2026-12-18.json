@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+    "date": "2026-12-17 23:34 UTC",
+    "date_iso": "2026-12-17T23:34:10Z"
+  },
+  {
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+    "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "Inside Microsoft&#8217;s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp&#8217;s biggest-ever outage & security incident, and more",
+    "date": "2026-12-17 18:23 UTC",
+    "date_iso": "2026-12-17T18:23:06Z"
+  },
+  {
+    "url": "https://openai.com/index/global-post-election-report",
+    "title": "Global post-election report",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "date": "2026-12-17 17:00 UTC",
+    "date_iso": "2026-12-17T17:00:00Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+    "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+    "source": "AI Engineer",
+    "type": "youtube",
+    "summary": "A personal agent needs web search, memory, browser access and a way to message its owner. Jakub Hojsan connects OpenRouter, Exa search highlights, Kernel and Mem0 in a local starter repository, then walks through Linq messaging and webhooks. When messaging onboarding hits a waitlist, he discusses terminal testing and Telegram as alternatives. He closes with rich link cards, reactions and …",
+    "date": "2026-12-17 14:00 UTC",
+    "date_iso": "2026-12-17T14:00:23Z"
+  }
+]
