@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+    "date": "2026-12-21 16:00 UTC",
+    "date_iso": "2026-12-21T16:00:00Z"
+  },
+  {
+    "url": "https://openai.com/index/voyager",
+    "title": "Introducing OpenAI Voyager",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "date": "2026-12-21 14:00 UTC",
+    "date_iso": "2026-12-21T14:00:00Z"
+  },
+  {
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "date": "2026-12-21 06:00 UTC",
+    "date_iso": "2026-12-21T06:00:00Z"
+  },
+  {
+    "url": "https://openai.com/index/next-generation-game-development",
+    "title": "The next generation of game development",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "date": "2026-12-21 05:44 UTC",
+    "date_iso": "2026-12-21T05:44:00Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+    "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+    "source": "Lex Fridman",
+    "type": "youtube",
+    "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. *Transcript:* https://lexfridman.com/boris-cherny-katelyn-lesse-transcript *CONTACT LEX:* *Feedback* - give feedback to Lex: https://lexfridman.com/survey *AMA* - submit questions, videos …",
+    "date": "2026-12-20 21:24 UTC",
+    "date_iso": "2026-12-20T21:24:17Z"
+  }
+]
