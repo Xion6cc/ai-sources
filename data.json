@@ -1,5 +1,77 @@
 [
   {
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "date": "2026-12-22 00:00 UTC",
+    "date_str": "2026-12-22",
+    "date_iso": "2026-12-22T00:00:00Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-22_Opening-an-OpenAI-Office-in-Canada.md"
+  },
+  {
+    "title": "Is It Still Worth Learning to Code in the Age of AI?",
+    "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "source": "Sebastian Raschka",
+    "type": "blog",
+    "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, &#8220;Is it still worth learning to code?&#8221;",
+    "date": "2026-12-21 23:10 UTC",
+    "date_str": "2026-12-21",
+    "date_iso": "2026-12-21T23:10:40Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-21_Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI.md"
+  },
+  {
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "source": "Sebastian Raschka",
+    "type": "blog",
+    "summary": "Hi, I&#8217;m Sebastian Raschka.",
+    "date": "2026-12-21 22:53 UTC",
+    "date_str": "2026-12-21",
+    "date_iso": "2026-12-21T22:53:28Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-21_Looped-Transformers-Qwen4-on-the-DGX-Spark-and-the-Open-Weight-Gap.md"
+  },
+  {
+    "title": "Building a Real-Time Ads Entity Graph",
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "source": "Netflix Tech Blog",
+    "type": "blog",
+    "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into …",
+    "date": "2026-12-21 18:20 UTC",
+    "date_str": "2026-12-21",
+    "date_iso": "2026-12-21T18:20:37Z",
+    "thumbnail_url": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-21_Building-a-Real-Time-Ads-Entity-Graph.md"
+  },
+  {
+    "title": "Highlights from Git 2.98",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+    "date": "2026-12-21 17:30 UTC",
+    "date_str": "2026-12-21",
+    "date_iso": "2026-12-21T17:30:16Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-21_Highlights-from-Git-298.md"
+  },
+  {
+    "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "source": "Meta Engineering",
+    "type": "blog",
+    "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan [...] Read More... The post …",
+    "date": "2026-12-21 17:00 UTC",
+    "date_str": "2026-12-21",
+    "date_iso": "2026-12-21T17:00:08Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-21_Accelerating-Metas-Migration-to-Post-Quantum-Cryptography.md"
+  },
+  {
     "title": "These are the Copilot skills GitHub employees use every day",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
     "source": "GitHub Engineering",
@@ -1730,20 +1802,6 @@
     "view_count": 137580,
     "view_count_display": "137.6K views",
     "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-22_Build-the-Workshop-Before-the-Software-Factory-Armin-Ronacher-Earendil.md"
-  },
-  {
-    "title": "Every Project Needs a Vision",
-    "url": "https://www.youtube.com/watch?v=X3bhjQbxnMg",
-    "source": "Kun Chen (@kunchenguid)",
-    "type": "youtube",
-    "summary": "Find everything from me here: https://linktr.ee/kunchenguid Vision skill: https://github.com/kunchenguid/vision Chapters: 0:00 Intro 1:00 Why do we need vision 4:42 Real examples 9:16 The /vision skill 11:16 Refining the vision 24:39 Result",
-    "date": "2026-11-22 13:00 UTC",
-    "date_str": "2026-11-22",
-    "date_iso": "2026-11-22T13:00:18Z",
-    "thumbnail_url": "https://img.youtube.com/vi/X3bhjQbxnMg/mqdefault.jpg",
-    "view_count": 1008,
-    "view_count_display": "1.0K views",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-22_Every-Project-Needs-a-Vision.md"
   },
   {
     "title": "The missing map of the sky",

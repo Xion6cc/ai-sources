@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "Opening an OpenAI Office in Canada",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "date": "2026-12-22 00:00 UTC",
+    "date_iso": "2026-12-22T00:00:00Z"
+  },
+  {
+    "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "title": "Is It Still Worth Learning to Code in the Age of AI?",
+    "source": "Sebastian Raschka",
+    "type": "blog",
+    "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, &#8220;Is it still worth learning to code?&#8221;",
+    "date": "2026-12-21 23:10 UTC",
+    "date_iso": "2026-12-21T23:10:40Z"
+  },
+  {
+    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "source": "Sebastian Raschka",
+    "type": "blog",
+    "summary": "Hi, I&#8217;m Sebastian Raschka.",
+    "date": "2026-12-21 22:53 UTC",
+    "date_iso": "2026-12-21T22:53:28Z"
+  },
+  {
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "title": "Building a Real-Time Ads Entity Graph",
+    "source": "Netflix Tech Blog",
+    "type": "blog",
+    "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into …",
+    "date": "2026-12-21 18:20 UTC",
+    "date_iso": "2026-12-21T18:20:37Z"
+  },
+  {
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "title": "Highlights from Git 2.98",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+    "date": "2026-12-21 17:30 UTC",
+    "date_iso": "2026-12-21T17:30:16Z"
+  },
+  {
+    "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "source": "Meta Engineering",
+    "type": "blog",
+    "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan [...] Read More... The post …",
+    "date": "2026-12-21 17:00 UTC",
+    "date_iso": "2026-12-21T17:00:08Z"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+    "date": "2026-12-21 16:00 UTC",
+    "date_iso": "2026-12-21T16:00:00Z"
+  }
+]
