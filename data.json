@@ -1,5 +1,53 @@
 [
   {
+    "title": "The Pragmatic Engineer in 2026",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+    "date": "2026-12-23 13:02 UTC",
+    "date_str": "2026-12-23",
+    "date_iso": "2026-12-23T13:02:41Z",
+    "thumbnail_url": "https://substack-post-media.s3.amazonaws.com/public/images/fa009ad4-5689-4953-a31d-0ad3621bfeb4_2048x1152.png",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-23_The-Pragmatic-Engineer-in-2026.md"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "type": "blog",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "date": "2026-12-22 19:00 UTC",
+    "date_str": "2026-12-22",
+    "date_iso": "2026-12-22T19:00:00Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-22_The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-63-Astra.md"
+  },
+  {
+    "title": "What if your data analytics agent can learn in between requests?",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "source": "GitHub Engineering",
+    "type": "blog",
+    "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+    "date": "2026-12-22 16:00 UTC",
+    "date_str": "2026-12-22",
+    "date_iso": "2026-12-22T16:00:00Z",
+    "thumbnail_url": "",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-22_What-if-your-data-analytics-agent-can-learn-in-between-requests.md"
+  },
+  {
+    "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+    "source": "The Pragmatic Engineer Newsletter",
+    "type": "blog",
+    "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
+    "date": "2026-12-22 15:35 UTC",
+    "date_str": "2026-12-22",
+    "date_iso": "2026-12-22T15:35:03Z",
+    "thumbnail_url": "https://substackcdn.com/image/fetch/$s_!xMvD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac3c42d3-5a39-4c70-b49a-b91174d500d9_1600x852.png",
+    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-12-22_The-Pragmatic-Engineer-essay-challenge-category-winners-and-essays-worth-reading.md"
+  },
+  {
     "title": "Opening an OpenAI Office in Canada",
     "url": "https://openai.com/index/opening-an-openai-office-in-canada",
     "source": "OpenAI",
@@ -1788,20 +1836,6 @@
     "view_count": 113315,
     "view_count_display": "113.3K views",
     "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-23_12-Rules-for-a-Software-Factory-That-Doesnt-Ship-Slop-Dex-Horthy-Factory.md"
-  },
-  {
-    "title": "Build the Workshop Before the Software Factory — Armin Ronacher, Earendil",
-    "url": "https://www.youtube.com/watch?v=JNexz3Tbiu8",
-    "source": "AI Engineer",
-    "type": "youtube",
-    "summary": "Earendil's Pi coding agent has the same core tools it had a year ago, yet it does far more because the models got better. Armin Ronacher shows his own session data: fewer corrections, tasks running 14 minutes instead of two and a half, and 141 projects started but only 10 to 15 kept alive. His case: human attention is still …",
-    "date": "2026-11-22 20:00 UTC",
-    "date_str": "2026-11-22",
-    "date_iso": "2026-11-22T20:00:27Z",
-    "thumbnail_url": "https://img.youtube.com/vi/JNexz3Tbiu8/mqdefault.jpg",
-    "view_count": 137580,
-    "view_count_display": "137.6K views",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-22_Build-the-Workshop-Before-the-Software-Factory-Armin-Ronacher-Earendil.md"
   },
   {
     "title": "The missing map of the sky",
