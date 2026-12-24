@@ -1786,58 +1786,6 @@
     "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-24_The-Pragmatic-Engineer-Essay-Challenge-Category-Winners-Part-1.md"
   },
   {
-    "title": "Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town",
-    "url": "https://www.youtube.com/watch?v=SRhXgeNluIk",
-    "source": "AI Engineer",
-    "type": "youtube",
-    "summary": "Software factories can turn out code faster than anyone can keep it clean, and the pile grows. Steve Yegge, creator of Beads and Gas Town, takes on software factories and how to escape the trash mountain they can leave behind. Speaker info: - https://x.com/steve_yegge Timestamps: 0:00 - Evolution of software factories 2:56 - Case study: Wyvern RPG 3:36 - Managing …",
-    "date": "2026-11-24 14:00 UTC",
-    "date_str": "2026-11-24",
-    "date_iso": "2026-11-24T14:00:11Z",
-    "thumbnail_url": "https://img.youtube.com/vi/SRhXgeNluIk/mqdefault.jpg",
-    "view_count": 6180,
-    "view_count_display": "6.2K views",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-24_Software-Factories-Escape-from-Trash-Mountain-Steve-Yegge-Gas-Town.md"
-  },
-  {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/index/ifood",
-    "source": "OpenAI",
-    "type": "blog",
-    "summary": "",
-    "date": "2026-11-24 00:00 UTC",
-    "date_str": "2026-11-24",
-    "date_iso": "2026-11-24T00:00:00Z",
-    "thumbnail_url": "",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-24_How-iFood-scales-coding-agents-across-15000-repositories.md"
-  },
-  {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "url": "https://openai.com/index/introducing-shirudo",
-    "source": "OpenAI",
-    "type": "blog",
-    "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-    "date": "2026-11-23 21:20 UTC",
-    "date_str": "2026-11-23",
-    "date_iso": "2026-11-23T21:20:00Z",
-    "thumbnail_url": "",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-23_OpenAI-and-Cisco-introduce-Shirudo.md"
-  },
-  {
-    "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory",
-    "url": "https://www.youtube.com/watch?v=-NFMsM2y0Vk",
-    "source": "AI Engineer",
-    "type": "youtube",
-    "summary": "The best model scores about 16% on Slop Code Bench, a new benchmark for how well agents evolve a code base over time. Dex Horthy uses that data to argue that software factories aren't new: they are good engineering with agents doing the building. He lays out 12 practices, from forward and back pressure to planning, visual alignment, lint rules …",
-    "date": "2026-11-23 20:00 UTC",
-    "date_str": "2026-11-23",
-    "date_iso": "2026-11-23T20:00:40Z",
-    "thumbnail_url": "https://img.youtube.com/vi/-NFMsM2y0Vk/mqdefault.jpg",
-    "view_count": 113315,
-    "view_count_display": "113.3K views",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-23_12-Rules-for-a-Software-Factory-That-Doesnt-Ship-Slop-Dex-Horthy-Factory.md"
-  },
-  {
     "title": "The missing map of the sky",
     "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
     "source": "Anthropic Research",
