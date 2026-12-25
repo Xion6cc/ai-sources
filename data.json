@@ -1746,46 +1746,6 @@
     "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-25_How-Anthropic-builds-software-in-2026-with-Katelyn-Lesse.md"
   },
   {
-    "title": "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp",
-    "url": "https://www.youtube.com/watch?v=Xyb1Bn_L2U4",
-    "source": "AI Engineer",
-    "type": "youtube",
-    "summary": "Amp spun out of Sourcegraph with 21 people and, unable to hire for a year, was forced to work in a radically different way. Quinn Slack explains what that looks like: no task tracker, no PMs, one meeting a week, everything done in the agent, and tiny monitored pushes instead of big releases. He shows Amp's bug-report loop that fixes …",
-    "date": "2026-11-25 14:00 UTC",
-    "date_str": "2026-11-25",
-    "date_iso": "2026-11-25T14:00:31Z",
-    "thumbnail_url": "https://img.youtube.com/vi/Xyb1Bn_L2U4/mqdefault.jpg",
-    "view_count": 5651,
-    "view_count_display": "5.7K views",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-25_How-21-People-Built-a-100M-Agent-Company-Quinn-Slack-Amp.md"
-  },
-  {
-    "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
-    "url": "https://www.youtube.com/watch?v=TvsF67C2F54",
-    "source": "AI Engineer",
-    "type": "youtube",
-    "summary": "Jarred Sumner, creator of Bun, recently merged a PR of several million lines that adds an ahead-of-time compiler to Bun, the runtime behind Claude Code. It went through five rewrites in about a month, and the result uses about 4x less memory and starts about 2x faster. He explains why the team made JavaScript faster instead of rewriting Claude Code …",
-    "date": "2026-11-24 20:00 UTC",
-    "date_str": "2026-11-24",
-    "date_iso": "2026-11-24T20:00:04Z",
-    "thumbnail_url": "https://img.youtube.com/vi/TvsF67C2F54/mqdefault.jpg",
-    "view_count": 36929,
-    "view_count_display": "36.9K views",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-24_How-to-Ship-Millions-of-Lines-of-Agent-Written-Code-Jarred-Sumner-Anthropic.md"
-  },
-  {
-    "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
-    "source": "The Pragmatic Engineer Newsletter",
-    "type": "blog",
-    "summary": "How is AI changing the way we build software? Excerpts from three category winners of our recent essay contest, with links to 40 more by software engineers and experts",
-    "date": "2026-11-24 19:16 UTC",
-    "date_str": "2026-11-24",
-    "date_iso": "2026-11-24T19:16:38Z",
-    "thumbnail_url": "https://substackcdn.com/image/fetch/$s_!nbv5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F710bc15b-efad-4643-bb7d-fd4748f219ff_1672x941.png",
-    "note_path": "file:///home/runner/work/ai-sources/ai-sources/notes/2026-11-24_The-Pragmatic-Engineer-Essay-Challenge-Category-Winners-Part-1.md"
-  },
-  {
     "title": "The missing map of the sky",
     "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
     "source": "Anthropic Research",
